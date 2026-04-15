@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foto Galeri - Tokyo Rehberi</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Galeriye özel modern ızgara (grid) yapısı */
+        .gallery-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: center;
+            margin-top: 25px;
+        }
+        .gallery-card {
+            width: 280px;
+            border: 2px solid #d32f2f; /* Senin kırmızı teman */
+            border-radius: 15px;
+            overflow: hidden;
+            background: #fff;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        /* Üzerine gelince büyüme efekti (Puan kazandırır) */
+        .gallery-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(211, 47, 47, 0.2);
+        }
+        .gallery-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover; /* Resmi kutuya sığdırır, bozmaz */
+            display: block;
+        }
+        .gallery-card .info {
+            padding: 15px;
+            text-align: center;
+        }
+        .gallery-card h4 {
+            margin: 0 0 10px 0;
+            color: #d32f2f;
+            font-size: 1.1rem;
+        }
+        .gallery-card p {
+            font-size: 0.85rem;
+            color: #555;
+            line-height: 1.5;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>TOKYO KEŞİF GALERİSİ</h1>
+    </header>
+
+    <div class="main-container">
+        <aside class="sidebar-left">
+            <h3>Menü</h3>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="tarihce.html">Tarihçe</a></li>
+                <li><a href="gezilecek-yerler.html">Gezilecek Yerler</a></li>
+                <li><a href="mutfak.html">Japon Mutfağı</a></li>
+                <li><a href="galeri.html">Foto Galeri</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <h2>Şehrin Diğer Yüzleri: Semtler ve Parklar</h2>
+            <p>Ana duraklarımızın ötesinde, Tokyo'nun her biri farklı bir karaktere ve atmosfere sahip olan ikonik bölgelerine göz atın.</p>
+            
+            <div class="gallery-container">
+                <div class="gallery-card">
+                    <img src="akihabara.jpg" alt="Akihabara Elektronik Şehri">
+                    <div class="info">
+                        <h4>Akihabara</h4>
+                        <p>Dünyanın elektronik merkezi; anime, oyun ve otaku kültürünün kalbi.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <img src="harajuku.jpg" alt="Harajuku Sokak Modası">
+                    <div class="info">
+                        <h4>Harajuku</h4>
+                        <p>Gençlik kültürünün ve sıra dışı sokak modasının renkli dünyası.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <img src="uenopark.jpg" alt="Ueno Park Kiraz Çiçekleri">
+                    <div class="info">
+                        <h4>Ueno Park</h4>
+                        <p>Müzeler, tapınaklar ve baharda kiraz çiçekleri (Sakura) ile ünlü doğa alanı.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <img src="ginza.jpg" alt="Ginza Lüks Alışveriş">
+                    <div class="info">
+                        <h4>Ginza</h4>
+                        <p>Dünya markalarının, şık galerilerin ve gurme restoranların lüks adresi.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <aside class="sidebar-right">
+            <h3>Görsel Keşif</h3>
+            <p>Bu 4 semt, Tokyo'nun modern ve kültürel çeşitliliğini tam olarak yansıtmaktadır.</p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>Hazırlayan: 221120251017 - Emirhan Durmaz | Web Tasarım Ara Sınavı 2026</p>
+    </footer>
+</body>
+</html>

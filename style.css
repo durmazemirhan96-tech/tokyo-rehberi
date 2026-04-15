@@ -1,0 +1,112 @@
+/* Google Fonts'tan modern bir yazı tipi ekleyelim */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header: Kırmızı Gradyan [cite: 19] */
+header {
+    background: linear-gradient(135deg, #d32f2f 0%, #b71c1c 100%);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Ana Taşıyıcı: 3 Sütunlu Yerleşim [cite: 18] */
+.main-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 20px;
+    flex: 1;
+    width: 95%;
+}
+
+/* Sidebarlar [cite: 20, 22] */
+aside {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    height: fit-content;
+}
+
+.sidebar-left { flex: 1; } /* [cite: 20] */
+.sidebar-right { flex: 1; } /* [cite: 22] */
+
+/* Başlıklar ve Çizgiler */
+.sidebar-left h3, .sidebar-right h3 {
+    border-bottom: 2px solid #d32f2f;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    color: #d32f2f;
+}
+
+/* Sol Menü Tasarımı [cite: 11] */
+.sidebar-left ul {
+    list-style: none;
+}
+
+.sidebar-left ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar-left ul li a {
+    text-decoration: none;
+    color: #555;
+    display: block;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.sidebar-left ul li a:hover {
+    background: #d32f2f;
+    color: white;
+    padding-left: 20px;
+}
+
+/* Ana İçerik Alanı [cite: 21] */
+.content {
+    flex: 2.5;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.content h2 {
+    color: #b71c1c;
+    margin-bottom: 20px;
+}
+
+/* Footer [cite: 23] */
+footer {
+    background: #222;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+    font-size: 0.9rem;
+}
+
